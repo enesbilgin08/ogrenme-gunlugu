@@ -1,6 +1,6 @@
 # Öğrenme Günlüğüm
 
-Bu depoda bilgisayar mühendisliği dersleri ve yazılım projeleri sırasında yeni öğrendiğim kavramları kısa notlar halinde paylaşıyorum.
+Bu depoda bilgisayar mühendisliği dersleri ve yazılım projeleri sırasında yeni öğrendiğim kavramları kısa notlar halinde paylaşacağım.
 
 ## Notlar
 
