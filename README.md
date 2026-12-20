@@ -6,3 +6,4 @@ Bu depoda bilgisayar mühendisliği dersleri ve yazılım projeleri sırasında 
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 20.12.2026 | Skaler ve vektörel çarpım | [fizik/vektorel-carpim.md](fizik/vektorel-carpim.md) |
